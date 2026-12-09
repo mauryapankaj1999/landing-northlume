@@ -3,24 +3,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Live Forex Trading Masterclass – Northlume</title>
+<title>Live Forex Trading Masterclass – Northlume Academy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="newcss.css">
 </head>
 <body>
 
-<div class="topbar"><span class="pill">LIVE EVENT</span> LIVE WEBINAR ACCESS  LIMITED SEATS AVAILABLE!</div>
+<div class="topbar"><span class="pill">LIVE EVENT</span> LIVE WEBINAR ACCESS — LIMITED SEATS AVAILABLE!</div>
 
-<header class="nav">
+<!-- <header class="nav">
   <div class="container nav-in">
-    <a href="#" class="logo">The <b>North</b>lume</a>
+    
+    <a href="#" class="logo">
+
+
+      <img src="img/new_logo11.png" alt="" class="img-fluid">
+
+
+
+    </a>
     <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav id="menu">
       <a href="#home">Home</a><a href="#learn">What You'll Learn</a><a href="#why">Why Attend?</a>
       <a href="#who">Who Should Attend?</a><a href="#reviews">Testimonial</a><a href="#faq">FAQ</a>
-      <a href="#register" class="btn btn-sm">Register Now</a>
+      <a href="#register" class="btn btn-sm">Register Now →</a>
+    </nav>
+  </div>
+</header> -->
+
+<header class="nav">
+  <div class="container nav-in">
+    <a href="#home" class="logo" aria-label="Northlume home">
+      <img src="img/new_logo11.png" alt="Northlume">
+    </a>
+    <button class="burger" aria-label="Menu" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav id="menu">
+      <a href="#home">Home</a><a href="#learn">What You'll Learn</a><a href="#why">Why Attend?</a>
+      <a href="#who">Who Should Attend?</a><a href="#reviews">Testimonial</a><a href="#faq">FAQ</a>
+      <a href="#register" class="btn btn-sm">Register Now →</a>
     </nav>
   </div>
 </header>
@@ -34,19 +56,24 @@
 
     <div class="hero-grid">
       <div>
-        <div class="video"><img src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Webinar preview"><button class="play" aria-label="Play video">▶</button></div>
+        <form class="lead-form" id="leadForm" novalidate>
+          <h2>Risk-free offer</h2>
+          <p class="fsub">Reserve your seat for the live masterclass</p>
+          <div class="frow">
+            <div class="fld"><label for="fn">FIRST NAME <span>*</span></label><input id="fn" name="firstName" type="text" autocomplete="given-name" required></div>
+            <div class="fld"><label for="ln">LAST NAME <span>*</span></label><input id="ln" name="lastName" type="text" autocomplete="family-name" required></div>
+          </div>
+          <div class="fld"><label for="em">EMAIL <span>*</span></label><input id="em" name="email" type="email" autocomplete="email" required></div>
+          <small class="ferr" id="ferr" role="alert"></small>
+          <button type="submit" class="fbtn">Register Now</button>
+          <p class="fnote"><i>✔</i> Limited seats · Live on 12th Dec 2026</p>
+        </form>
         <div class="mini-row">
           <div class="mini"><b>Learn Forex Basics</b><span>Understand currency pairs and market movements.</span></div>
           <div class="mini"><b>Read Price Charts</b><span>Explore technical analysis and price action.</span></div>
           <div class="mini"><b>Understand Risk</b><span>Learn about stop-loss and capital protection.</span></div>
         </div>
       </div>
-
-
-      
-
-
-
       <aside class="card-details" id="register">
         <h2>Take your initial step toward becoming a <span class="o">Forex Trading expert.</span></h2>
         <h3>Workshop Details</h3>
@@ -56,8 +83,8 @@
           <li><i>💻</i><div><small>Workshop:</small><b>Live Online Session</b></div></li>
           <li><i>🌐</i><div><small>Language:</small><b>English, Telugu &amp; Hindi</b></div></li>
         </ul>
-        <div class="price-row"><span>LIVE WEBINAR ACCESS</span><strong></strong></div>
-        <a href="#" class="btn btn-block">REGISTER NOW FOR </a>
+        <div class="price-row"><span>LIVE WEBINAR ACCESS</span><strong>LIMITED SEATS</strong></div>
+        <a href="#" class="btn btn-block">REGISTER NOW →</a>
         <p class="note">🔒 Learn the process. Understand the risks. Trade with a plan.</p>
       </aside>
     </div>
@@ -77,7 +104,7 @@
       <article class="card flat"><span class="ic">🧮</span><div><h4>05. Entry, Exit &amp; Stop-Loss</h4><p>Understand how entry levels, exit plans, and stop-loss orders fit into a trading strategy.</p></div></article>
       <article class="card flat"><span class="ic">🛡️</span><div><h4>06. Risk &amp; Money Management</h4><p>Learn about position sizing, risk exposure, and why capital protection matters in trading.</p></div></article>
     </div>
-    <div class="center"><a href="#register" class="btn">BOOK MY SEAT FOR </a></div>
+    <div class="center"><a href="#register" class="btn">BOOK MY SEAT →</a></div>
   </div>
 </section>
 
@@ -91,9 +118,9 @@
       <article class="card"><span class="ic">📊</span><h4>Understand Chart Behaviour</h4><p>Explore how traders use technical analysis to interpret market movements.</p></article>
       <article class="card"><span class="ic">🎯</span><h4>Develop a Trading Process</h4><p>Learn trading rules, planned entries, and defined exits matter.</p></article>
       <article class="card"><span class="ic">🛡️</span><h4>Understand Risk Before Execution</h4><p>Discover how position sizing and stop-loss placement can help manage potential losses.</p></article>
-      <article class="card"><span class="ic">🎟️</span><h4>Affordable Learning Opportunity</h4><p>Get access to this live educational session for a one-time registration fee of </p></article>
+      <article class="card"><span class="ic">🎟️</span><h4>Live Learning Opportunity</h4><p>Get access to this live educational session and learn the concepts in a guided, interactive format.</p></article>
     </div>
-    <div class="center"><a href="#register" class="btn">Register Now </a></div>
+    <div class="center"><a href="#register" class="btn">Register Now →</a></div>
   </div>
 </section>
 
@@ -115,27 +142,27 @@
   <div class="container">
     <p class="eyebrow dark center">TESTIMONIAL</p>
     <h2 class="title">Learning That Builds a <span class="o">Stronger Trading Foundation</span></h2>
-    <p class="desc">Hear from learners about their experience with northlume, their understanding of trading concepts, and their learning journey.</p>
+    <p class="desc">Hear from learners about their experience with Northlume Academy, their understanding of trading concepts, and their learning journey.</p>
     <div class="slider" id="slider">
-      <article class="review"><div class="rh"><span class="tag">Student Feedback</span><span class="stars">★★★★★</span></div><p>"I started with very little knowledge of the financial markets, but the academy helped simplify trading concepts from the basics. The teaching approach made it easier to understand Forex trading and build a stronger foundation."</p><div class="who"><span class="av">DS</span><div><b>— Dinesh Sharma</b><small>Learner at northlume</small></div></div></article>
-      <article class="review"><div class="rh"><span class="tag">Student Feedback</span><span class="stars">★★★★★</span></div><p>"The training is practical and well-structured. The sessions helped me develop a better understanding of price action, market structure, and risk management. The learning experience has been valuable for my trading journey."</p><div class="who"><span class="av">VA</span><div><b>— Varshni Arun</b><small>Learner at northlume</small></div></div></article>
-      <article class="review"><div class="rh"><span class="tag">Student Feedback</span><span class="stars">★★★★★</span></div><p>"The teaching is informative, clear, and delivered with patience. Being able to revisit lessons until the concepts are understood is especially helpful. The modern classrooms and large display screen also make market analysis easier to follow."</p><div class="who"><span class="av">UJ</span><div><b>— Uday Jaas</b><small>Learner at northlume</small></div></div></article>
-      <article class="review"><div class="rh"><span class="tag">Student Feedback</span><span class="stars">★★★★★</span></div><p>"The academy provides a supportive learning environment for beginners. Instructors explain market concepts carefully, emphasise capital protection, and help students work through doubts. The teaching approach encourages disciplined learning."</p><div class="who"><span class="av">CH</span><div><b>— Channabasappa Hugge</b><small>Learner at northlume</small></div></div></article>
+      <article class="review"><div class="rh"><span class="tag">Student Feedback</span><span class="stars">★★★★★</span></div><p>"I started with very little knowledge of the financial markets, but the academy helped simplify trading concepts from the basics. The teaching approach made it easier to understand Forex trading and build a stronger foundation."</p><div class="who"><span class="av">DS</span><div><b>— Dinesh Sharma</b><small>Learner at Northlume Academy</small></div></div></article>
+      <article class="review"><div class="rh"><span class="tag">Student Feedback</span><span class="stars">★★★★★</span></div><p>"The training is practical and well-structured. The sessions helped me develop a better understanding of price action, market structure, and risk management. The learning experience has been valuable for my trading journey."</p><div class="who"><span class="av">VA</span><div><b>— Varshni Arun</b><small>Learner at Northlume Academy</small></div></div></article>
+      <article class="review"><div class="rh"><span class="tag">Student Feedback</span><span class="stars">★★★★★</span></div><p>"The teaching is informative, clear, and delivered with patience. Being able to revisit lessons until the concepts are understood is especially helpful. The modern classrooms and large display screen also make market analysis easier to follow."</p><div class="who"><span class="av">UJ</span><div><b>— Uday Jaas</b><small>Learner at Northlume Academy</small></div></div></article>
+      <article class="review"><div class="rh"><span class="tag">Student Feedback</span><span class="stars">★★★★★</span></div><p>"The academy provides a supportive learning environment for beginners. Instructors explain market concepts carefully, emphasise capital protection, and help students work through doubts. The teaching approach encourages disciplined learning."</p><div class="who"><span class="av">CH</span><div><b>— Channabasappa Hugge</b><small>Learner at Northlume Academy</small></div></div></article>
     </div>
-    <!-- <div class="dots" id="dots"></div> -->
-    <div class="center"><a href="#register" class="btn">JOIN THE LIVE FOREX MASTERCLASS</a></div>
+    <div class="dots" id="dots"></div>
+    <div class="center"><a href="#register" class="btn">JOIN THE LIVE FOREX MASTERCLASS →</a></div>
   </div>
 </section>
 
 <section class="dark-band">
   <div class="container">
-    <h2>Join northlume India's Most Loved and <span class="o">Highly Rated</span><br><span class="o">Forex Trading Academy</span></h2>
+    <h2>Join Northlume Academy India's Most Loved and <span class="o">Highly Rated</span><br><span class="o">Forex Trading Academy</span></h2>
     <div class="yt">
       <div class="subs"><b>60K+</b><span>Subscribers</span></div>
       <div class="yt-card">
         <div class="yt-top"><span>▶ YouTube</span><span>Search</span><span>Sign in</span></div>
-        <div class="yt-banner"><b>northlume</b><small>EMPOWERING CONFIDENT &amp; DISCIPLINED TRADERS</small></div>
-        <div class="yt-info"><span class="av">ST</span><div><b>northlume</b><small>@thesafetraderacademy • 60K+ subscribers • 500+ videos</small></div><button class="btn btn-sm">Subscribe</button></div>
+        <div class="yt-banner"><b>NORTHLUME ACADEMY</b><small>EMPOWERING CONFIDENT &amp; DISCIPLINED TRADERS</small></div>
+        <div class="yt-info"><span class="av">NL</span><div><b>Northlume Academy</b><small>@northlume • 60K+ subscribers • 500+ videos</small></div><button class="btn btn-sm">Subscribe</button></div>
       </div>
     </div>
   </div>
@@ -144,7 +171,7 @@
 <section class="crowd">
   <div class="crowd-in container">
     <p>From Learning to Earning</p>
-    <h2><span class="o">35,000+</span> Traders Trust northlume!</h2>
+    <h2><span class="o">35,000+</span> Traders Trust Northlume Academy!</h2>
   </div>
 </section>
 
@@ -153,14 +180,14 @@
     <p class="eyebrow dark center">FREQUENTLY ASKED QUESTIONS</p>
     <h2 class="title">Common Questions <span class="o">Answered</span></h2>
     <div class="faq">
-      <div class="qa"><button aria-expanded="false">Is this Forex webinar free?<i>⌄</i></button><div class="ans"><p>No. Live webinar access is available for a one-time registration fee of </p></div></div>
+      <div class="qa"><button aria-expanded="false">Is registration required?<i>⌄</i></button><div class="ans"><p>Yes. Please complete the registration form to receive your live webinar access details.</p></div></div>
       <div class="qa"><button aria-expanded="false">Is this webinar suitable for beginners?<i>⌄</i></button><div class="ans"><p>Yes. The session is designed for beginners and aspiring traders.</p></div></div>
       <div class="qa"><button aria-expanded="false">What will I learn during the session?<i>⌄</i></button><div class="ans"><p>Forex market basics, currency pairs, technical analysis, trade setups, entry/exit and risk management.</p></div></div>
       <div class="qa"><button aria-expanded="false">How will the webinar be conducted?<i>⌄</i></button><div class="ans"><p>It is a live online session. Access details are shared after registration.</p></div></div>
       <div class="qa"><button aria-expanded="false">Do I need prior trading experience?<i>⌄</i></button><div class="ans"><p>No prior experience is needed.</p></div></div>
       <div class="qa"><button aria-expanded="false">Will I receive guaranteed trading profits?<i>⌄</i></button><div class="ans"><p>No. This is an educational session and does not guarantee profits. Trading involves risk.</p></div></div>
       <div class="qa"><button aria-expanded="false">Will I receive a recording?<i>⌄</i></button><div class="ans"><p>Please check the registration confirmation for recording details.</p></div></div>
-      <div class="qa open"><button aria-expanded="true">How can I register?<i>⌄</i></button><div class="ans"><p>Complete the registration form and pay the  fee using the available payment method. Follow the instructions to receive your webinar access details.</p></div></div>
+      <div class="qa open"><button aria-expanded="true">How can I register?<i>⌄</i></button><div class="ans"><p>Complete the registration form on this page. Follow the instructions to receive your webinar access details.</p></div></div>
     </div>
   </div>
 </section>
@@ -171,18 +198,25 @@
       <h2>Take Your First Step Toward Understanding Forex Trading</h2>
       <p>Learn the fundamentals of currency markets, chart analysis, and risk management in a live educational masterclass.</p>
       <span class="chip">LIVE FOREX TRADING MASTERCLASS</span>
-      <div class="meta"><span>📅 12th Dec 2026</span><span>🕖 7.00 PM to 9.00 PM</span><span>💻 Live Online Session</span><span>🎟️</span></div>
+      <div class="meta"><span>📅 12th Dec 2026</span><span>🕖 7.00 PM to 9.00 PM</span><span>💻 Live Online Session</span><span>🎟️ Registration Open</span></div>
     </div>
-    <div class="cta-r"><a href="#register" class="btn btn-block">RESERVE MY SEAT</a><small>Build your knowledge before making trading decisions.</small></div>
+    <div class="cta-r"><a href="#register" class="btn btn-block">RESERVE MY SEAT →</a><small>Build your knowledge before making trading decisions.</small></div>
   </div>
 </section>
 
 <footer>
   <div class="container foot">
     <div class="disc"><b>⚠ Disclaimer</b><p>This masterclass is for educational purposes only and does not constitute investment advice or a recommendation to trade any financial instrument. Trading involves risk of loss, and no returns are guaranteed. Indian residents should verify that any proposed foreign exchange transaction and trading platform comply with applicable RBI and FEMA requirements before participating.</p></div>
-    <div class="copy"><span>© 2026 northlume. All Rights Reserved.</span><span>Learn · Practice · Trade Safely</span></div>
+    <div class="copy"><span>© 2026 Northlume Academy. All Rights Reserved.</span><span>Learn · Practice · Trade Safely</span></div>
   </div>
 </footer>
+
+<div class="sticky-cta" id="stickyCta" aria-hidden="true">
+  <div class="container sc-in">
+    <div class="sc-txt"><b>Live Forex Masterclass · 12th Dec, 7 PM</b><span><strong>Limited seats</strong> — Register now</span></div>
+    <a href="#register" class="btn" tabindex="-1">Register Now →</a>
+  </div>
+</div>
 
 <script src="script.js"></script>
 </body>
