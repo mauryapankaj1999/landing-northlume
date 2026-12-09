@@ -1140,7 +1140,7 @@ footer {
 }
 @media (max-width: 480px) {
   .logo img {
-    height: 38px;
+    height: 25px;
   }
   .nav-in {
     padding: 9px 0;
