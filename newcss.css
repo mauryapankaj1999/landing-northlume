@@ -1156,3 +1156,64 @@ footer {
   height: 35px;
   object-fit: contain;
 }
+
+
+/* model css */
+/* popup modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(7, 13, 34, 0.55);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s;
+}
+.modal.show {
+  opacity: 1;
+  visibility: visible;
+}
+.modal-box {
+  position: relative;
+  width: min(460px, 100%);
+  max-height: 92vh;
+  overflow-y: auto;
+  color: #fff;
+  transform: translateY(20px) scale(0.97);
+  transition: transform 0.3s;
+}
+.modal.show .modal-box {
+  transform: none;
+}
+.modal-x {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  z-index: 2;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.modal-x:hover {
+  background: var(--orange);
+}
+.modal .lead-form {
+  margin: 0;
+}
+body.lock {
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: reduce) {
+  .modal, .modal-box { transition: none !important; }
+}

@@ -60,10 +60,30 @@
           <h2>Risk-free offer</h2>
           <p class="fsub">Reserve your seat for the live masterclass</p>
           <div class="frow">
-            <div class="fld"><label for="fn">FIRST NAME <span>*</span></label><input id="fn" name="firstName" type="text" autocomplete="given-name" required></div>
-            <div class="fld"><label for="ln">LAST NAME <span>*</span></label><input id="ln" name="lastName" type="text" autocomplete="family-name" required></div>
+            <div class="fld"><label for="fn">Full NAME <span>*</span></label>
+              <input id="fn" name="firstName" type="text" 
+              placeholder="Enter your Name"
+              autocomplete="given-name" required></div>
+            <div class="fld"><label for="ln">Phone Number <span>*</span></label>
+            
+   <input
+    id="ln"
+    name="phone"
+    type="text"
+    placeholder="Enter mobile Number"
+    maxlength="10"
+    minlength="10"
+    inputmode="numeric"
+    pattern="[0-9]{10}"
+    oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10)"
+    required
+  >
+
+            </div>
           </div>
-          <div class="fld"><label for="em">EMAIL <span>*</span></label><input id="em" name="email" type="email" autocomplete="email" required></div>
+          <div class="fld"><label for="em">EMAIL <span>*</span></label>
+            <input id="em" name="email" type="email" placeholder="Enter your Email id" autocomplete="email" required>
+          </div>
           <small class="ferr" id="ferr" role="alert"></small>
           <button type="submit" class="fbtn">Register Now</button>
           <p class="fnote"><i>✔</i> Limited seats · Live on 12th Dec 2026</p>
@@ -81,7 +101,7 @@
           <li><i>📅</i><div><small>Date:</small><b>12th Dec 2026</b></div></li>
           <li><i>🕖</i><div><small>Time:</small><b>7.00 PM to 9.00 PM</b></div></li>
           <li><i>💻</i><div><small>Workshop:</small><b>Live Online Session</b></div></li>
-          <li><i>🌐</i><div><small>Language:</small><b>English, Telugu &amp; Hindi</b></div></li>
+          <li><i>🌐</i><div><small>Language:</small><b>English, &amp; Hindi</b></div></li>
         </ul>
         <div class="price-row"><span>LIVE WEBINAR ACCESS</span><strong>LIMITED SEATS</strong></div>
         <a href="#" class="btn btn-block">REGISTER NOW →</a>
@@ -217,6 +237,36 @@
     <a href="#register" class="btn" tabindex="-1">Register Now →</a>
   </div>
 </div>
+
+
+
+
+
+
+
+
+
+
+<div class="modal" id="leadModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="modal-box">
+    <button class="modal-x" type="button" aria-label="Close">&times;</button>
+    <form class="lead-form" id="popupForm" novalidate>
+      <h2 id="mTitle">Reserve Your Seat</h2>
+      <p class="fsub">Live Forex Masterclass · 12th Dec, 7 PM</p>
+      <div class="fld"><label for="pn">Full NAME <span>*</span></label>
+        <input id="pn" name="firstName" type="text" placeholder="Enter your Name" autocomplete="name" required></div>
+      <div class="fld"><label for="pp">Phone Number <span>*</span></label>
+        <input id="pp" name="phone" type="text" placeholder="Enter mobile Number" maxlength="10" inputmode="numeric"
+          oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,10)" required></div>
+      <div class="fld"><label for="pe">EMAIL <span>*</span></label>
+        <input id="pe" name="email" type="email" placeholder="Enter your Email id" autocomplete="email" required></div>
+      <small class="ferr" role="alert"></small>
+      <button type="submit" class="fbtn">Register Now</button>
+      <p class="fnote"><i>✔</i> Limited seats · Live on 12th Dec 2026</p>
+    </form>
+  </div>
+</div>
+<script src="leads.js"></script>
 
 <script src="script.js"></script>
 </body>
