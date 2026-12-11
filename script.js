@@ -118,11 +118,11 @@ function bindLead(form) {
     const data = { name, phone, email };
 
     try {
-      await sendToSheet(data);   // leads.js me defined hai
-      form.innerHTML = '<div class="fok"><h2>You\'re in! 🎉</h2><p>Thanks ' +
-        name.replace(/</g, '&lt;') +
-        ', your registration is received. Check your email for the webinar access details.</p></div>';
-      form.dataset.done = '1';
+     await sendToSheet(data);   // leads.js me defined hai
+window.location.href = 'thankyou.html';
+
+
+
     } catch (err) {
       console.error('Lead error:', err);
       btn.disabled = false; btn.textContent = 'Register Now';
