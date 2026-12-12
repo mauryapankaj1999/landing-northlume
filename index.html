@@ -9,25 +9,25 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="newcss.css">
 
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2356324361851974');
+fbq('track', 'PageView');
+</script>
 </head>
 <body>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2356324361851974&ev=PageView&noscript=1"
+/></noscript>
 
 <div class="topbar"><span class="pill">LIVE EVENT</span> LIVE WEBINAR ACCESS — LIMITED SEATS AVAILABLE!</div>
-
-<!-- <header class="nav">
-  <div class="container nav-in">
-    
-    <a href="#" class="logo">
-      <img src="img/new_logo11.png" alt="" class="img-fluid">
-    </a>
-    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav id="menu">
-      <a href="#home">Home</a><a href="#learn">What You'll Learn</a><a href="#why">Why Attend?</a>
-      <a href="#who">Who Should Attend?</a><a href="#reviews">Testimonial</a><a href="#faq">FAQ</a>
-      <a href="#register" class="btn btn-sm">Register Now →</a>
-    </nav>
-  </div>
-</header> -->
 
 <header class="nav">
   <div class="container nav-in">
@@ -57,24 +57,11 @@
           <p class="fsub">Reserve your seat for the live masterclass</p>
           <div class="frow">
             <div class="fld"><label for="fn">Full NAME <span>*</span></label>
-              <input id="fn" name="firstName" type="text" 
-              placeholder="Enter your Name"
-              autocomplete="given-name" required></div>
+              <input id="fn" name="firstName" type="text" placeholder="Enter your Name" autocomplete="name" required></div>
             <div class="fld"><label for="ln">Phone Number <span>*</span></label>
-            
-   <input
-    id="ln"
-    name="phone"
-    type="text"
-    placeholder="Enter mobile Number"
-    maxlength="10"
-    minlength="10"
-    inputmode="numeric"
-    pattern="[0-9]{10}"
-    oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10)"
-    required
-  >
-
+              <input id="ln" name="phone" type="text" placeholder="Enter mobile Number" maxlength="10" minlength="10"
+                inputmode="numeric" pattern="[0-9]{10}"
+                oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10)" required>
             </div>
           </div>
           <div class="fld"><label for="em">EMAIL <span>*</span></label>
@@ -82,7 +69,7 @@
           </div>
           <small class="ferr" id="ferr" role="alert"></small>
           <button type="submit" class="fbtn">Register Now</button>
-          <p class="fnote"><i>✔</i> Limited seats · Live on 12th Dec 2026</p>
+          <p class="fnote"><i>✔</i> Limited seats · Live on 13th Dec 2026</p>
         </form>
         <div class="mini-row">
           <div class="mini"><b>Learn Forex Basics</b><span>Understand currency pairs and market movements.</span></div>
@@ -94,13 +81,13 @@
         <h2>Take your initial step toward becoming a <span class="o">Forex Trading expert.</span></h2>
         <h3>Workshop Details</h3>
         <ul class="details">
-          <li><i>📅</i><div><small>Date:</small><b>12th Dec 2026</b></div></li>
+          <li><i>📅</i><div><small>Date:</small><b>13th Dec 2026</b></div></li>
           <li><i>🕖</i><div><small>Time:</small><b>7.00 PM to 9.00 PM</b></div></li>
           <li><i>💻</i><div><small>Workshop:</small><b>Live Online Session</b></div></li>
           <li><i>🌐</i><div><small>Language:</small><b>English, &amp; Hindi</b></div></li>
         </ul>
         <div class="price-row"><span>LIVE WEBINAR ACCESS</span><strong>LIMITED SEATS</strong></div>
-        <a href="#" class="btn btn-block">REGISTER NOW →</a>
+        <a href="#register" class="btn btn-block">REGISTER NOW →</a>
         <p class="note">🔒 Learn the process. Understand the risks. Trade with a plan.</p>
       </aside>
     </div>
@@ -214,7 +201,7 @@
       <h2>Take Your First Step Toward Understanding Forex Trading</h2>
       <p>Learn the fundamentals of currency markets, chart analysis, and risk management in a live educational masterclass.</p>
       <span class="chip">LIVE FOREX TRADING MASTERCLASS</span>
-      <div class="meta"><span>📅 12th Dec 2026</span><span>🕖 7.00 PM to 9.00 PM</span><span>💻 Live Online Session</span><span>🎟️ Registration Open</span></div>
+      <div class="meta"><span>📅 13th Dec 2026</span><span>🕖 7.00 PM to 9.00 PM</span><span>💻 Live Online Session</span><span>🎟️ Registration Open</span></div>
     </div>
     <div class="cta-r"><a href="#register" class="btn btn-block">RESERVE MY SEAT →</a><small>Build your knowledge before making trading decisions.</small></div>
   </div>
@@ -227,28 +214,19 @@
   </div>
 </footer>
 
-<div class="sticky-cta" id="stickyCta" aria-hidden="true">
+<div class="sticky-cta" id="stickyCta">
   <div class="container sc-in">
-    <div class="sc-txt"><b>Live Forex Masterclass · 12th Dec, 7 PM</b><span><strong>Limited seats</strong> — Register now</span></div>
-    <a href="#register" class="btn" tabindex="-1">Register Now →</a>
+    <div class="sc-txt"><b>Live Forex Masterclass · 13th Dec, 7 PM</b><span><strong>Limited seats</strong> — Register now</span></div>
+    <a href="#register" class="btn">Register Now →</a>
   </div>
 </div>
-
-
-
-
-
-
-
-
-
 
 <div class="modal" id="leadModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="mTitle">
   <div class="modal-box">
     <button class="modal-x" type="button" aria-label="Close">&times;</button>
     <form class="lead-form" id="popupForm" novalidate>
       <h2 id="mTitle">Reserve Your Seat</h2>
-      <p class="fsub">Live Forex Masterclass · 12th Dec, 7 PM</p>
+      <p class="fsub">Live Forex Masterclass · 13th Dec, 7 PM</p>
       <div class="fld"><label for="pn">Full NAME <span>*</span></label>
         <input id="pn" name="firstName" type="text" placeholder="Enter your Name" autocomplete="name" required></div>
       <div class="fld"><label for="pp">Phone Number <span>*</span></label>
@@ -258,10 +236,11 @@
         <input id="pe" name="email" type="email" placeholder="Enter your Email id" autocomplete="email" required></div>
       <small class="ferr" role="alert"></small>
       <button type="submit" class="fbtn">Register Now</button>
-      <p class="fnote"><i>✔</i> Limited seats · Live on 12th Dec 2026</p>
+      <p class="fnote"><i>✔</i> Limited seats · Live on 13th Dec 2026</p>
     </form>
   </div>
 </div>
+
 <script src="leads.js"></script>
 <script src="script.js"></script>
 </body>

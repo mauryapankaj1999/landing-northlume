@@ -25,6 +25,9 @@ body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
 }
+body:has(.sticky-cta) {
+  padding-bottom: 70px;
+}
 img {
   max-width: 100%;
   display: block;
@@ -994,7 +997,7 @@ footer {
   }
 }
 
-/* sticky bottom CTA */
+/* sticky bottom CTA (hamesha visible) */
 .sticky-cta {
   position: fixed;
   left: 0;
@@ -1002,17 +1005,11 @@ footer {
   bottom: 0;
   z-index: 60;
   background: rgba(10, 19, 48, 0.96);
+  -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
   border-top: 2px solid var(--orange);
   box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.35);
   padding: 10px 0 calc(10px + env(safe-area-inset-bottom));
-  transform: translateY(110%);
-  transition: transform 0.35s ease;
-  visibility: hidden;
-}
-.sticky-cta.show {
-  transform: none;
-  visibility: visible;
 }
 .sc-in {
   display: flex;
@@ -1060,9 +1057,6 @@ footer {
   .sticky-cta .btn {
     padding: 11px 14px;
     font-size: 0.76rem;
-  }
-  body {
-    padding-bottom: 70px;
   }
 }
 
@@ -1157,8 +1151,6 @@ footer {
   object-fit: contain;
 }
 
-
-/* model css */
 /* popup modal */
 .modal {
   position: fixed;
@@ -1215,5 +1207,8 @@ body.lock {
   overflow: hidden;
 }
 @media (prefers-reduced-motion: reduce) {
-  .modal, .modal-box { transition: none !important; }
+  .modal,
+  .modal-box {
+    transition: none !important;
+  }
 }
